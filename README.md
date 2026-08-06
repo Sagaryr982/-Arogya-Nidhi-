@@ -46,7 +46,6 @@ navigation/ → Navigation routes and host
 
 ### Clone the Repository
 
-git clone [https://github.com/malikarshid01430-byte/ArogyaNidhi.git](https://github.com/malikarshid01430-byte/ArogyaNidhi.git)
 
 ---
 
@@ -133,7 +132,7 @@ This project is for educational and personal use
 
 ## 👨‍💻 Author
 
-Developed by Arshid Ahmad Malik
+Developed by Sagar Y R
 
 ---
 
